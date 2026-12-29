@@ -1,0 +1,12 @@
+[
+  {
+    "op" : "test",
+    "path" : "/inventoryIcon",
+    "value" : "present4.png"
+  },
+  {
+    "op" : "replace",
+    "path" : "/inventoryIcon",
+    "value" : "present4icon.png"
+  }
+]

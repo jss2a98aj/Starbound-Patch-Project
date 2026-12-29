@@ -1,0 +1,12 @@
+[
+  {
+    "op" : "test",
+    "path" : "/aliases/default.default",
+    "value" : "default.0"
+  },
+  {
+    "op" : "replace",
+    "path" : "/aliases/default.default",
+    "value" : "default.off"
+  }
+]

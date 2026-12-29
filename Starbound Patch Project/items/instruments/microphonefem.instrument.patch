@@ -1,0 +1,12 @@
+[
+  {
+    "op" : "test",
+    "path" : "/inventoryIcon",
+    "value" : "microphonefem.png"
+  },
+  {
+    "op" : "replace",
+    "path" : "/inventoryIcon",
+    "value" : "microphonefemicon.png"
+  }
+]
