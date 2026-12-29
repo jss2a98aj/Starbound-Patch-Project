@@ -1,0 +1,7 @@
+[
+	{
+		"op": "add",
+		"path": "/emitters",
+		"value": ["defaultred", "defaultwhite"]
+	}
+]
