@@ -1,0 +1,12 @@
+[
+  {
+    "op" : "test",
+    "path" : "/shortdescription",
+    "value" : "Protectorate Bunk Bed."
+  },
+  {
+    "op" : "replace",
+    "path" : "/shortdescription",
+    "value" : "Protectorate Bunk Bed"
+  }
+]
